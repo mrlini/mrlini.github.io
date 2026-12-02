@@ -89,7 +89,7 @@ Students are __eligible to take the PRACTICAL EXAM__ <font color='red'>only if</
 Students are __eligible to take the WRITTEN EXAM__ <font color='red'>only if</font> they have an average grade $\geq5$ for laboratory work (otherwise, students must retake the course in the following academic year).
 
 ### <font color='red'>Test / partial exam</font>:
-- During Week 11, on December 10, 2026, students will take a test during the Course. The material covered by this test will be specified during the lectures. Attendance at this test is mandatory. This is a continuous assessment activity and cannot be retaken.
+- During Week ~~11, on December 10~~, 12, on December 17, 2026, students will take a test during the Course. The material covered by this test will be specified during the lectures. Attendance at this test is mandatory. This is a continuous assessment activity and cannot be retaken.
 
 ### <font color='red'>Practical exam</font>:
 The practical exam will take place between __January 11 and 15, 2027__, during the laboratory sessions. Students are eligible to take the written exam during the regular session only if they achieve a grade of at least 5 on the practical exam. Otherwise, they may only take the exam during the retake session; the grade obtained on the practical exam during the January 11–15, 2027 period will be used to calculate the final grade. If a student fails to attend the practical exam during the January 11–15, 2027 period, the practical exam grade will be 0. __THE PRACTICAL EXAM CANNOT BE RETAKEN!__
